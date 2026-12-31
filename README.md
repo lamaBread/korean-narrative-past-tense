@@ -9,6 +9,7 @@ This is the companion repository for the paper “근대소설 서술 지문의 
 | Where | What |
 |---|---|
 | [`data/codebook/`](data/codebook/) | The codebook files as registered, unchanged |
+| [`data/works.csv`](data/works.csv) | Editions and text sources of the 230 works (in Korean; the texts are not included) |
 | [`docs/03_codebook.md`](docs/03_codebook.md) | Guide to the codebook, the model and the call settings |
 | [`docs/05_statistics.md`](docs/05_statistics.md) | Estimators, the rules for each conclusion, and the simulation |
 | [`results/simulation.csv`](results/simulation.csv) | Simulation results by scenario |

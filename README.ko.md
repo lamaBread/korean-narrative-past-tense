@@ -9,6 +9,7 @@
 | 자리 | 내용 |
 |---|---|
 | [`data/codebook/`](data/codebook/) | 사전등록한 코드북 파일 그대로 |
+| [`data/works.csv`](data/works.csv) | 작품 230편의 판과 본문의 출처. 본문은 싣지 않음 |
 | [`docs/03_codebook.md`](docs/03_codebook.md) | 코드북, 판정 모델, 호출 설정의 안내 |
 | [`docs/05_statistics.md`](docs/05_statistics.md) | 추정식, 결론을 정하는 규칙, 모의실험 |
 | [`results/simulation.csv`](results/simulation.csv) | 모의실험의 상황별 결과 |
