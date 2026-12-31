@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the associated paper (preferred-citation)."
+title: "korean-narrative-past-tense"
+type: dataset
+authors:
+  - family-names: "Lee"
+    given-names: "Siheon"
+    orcid: "https://orcid.org/0009-0001-3177-9120"
+    affiliation: "Academy of Korean Studies"
+  - family-names: "Jeon"
+    given-names: "Yunu"
+    orcid: "https://orcid.org/0009-0009-8134-1192"
+    affiliation: "Academy of Korean Studies"
+repository-code: "https://github.com/lamaBread/korean-narrative-past-tense"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+abstract: "Codebook, statistical methods and simulation results for a study of the past-tense suffix ‘-었-’ and narrative speed in Korean fiction printed between 1906 and 1925."
+keywords:
+  - modern Korean fiction
+  - narration
+  - narrative speed
+  - past tense
+  - large language model
+preferred-citation:
+  type: conference-paper
+  title: "근대소설 서술 지문의 ‘-었-’ 의무화와 서술 속도"
+  authors:
+    - family-names: "Lee"
+      given-names: "Siheon"
+      orcid: "https://orcid.org/0009-0001-3177-9120"
+    - family-names: "Jeon"
+      given-names: "Yunu"
+      orcid: "https://orcid.org/0009-0009-8134-1192"
+  conference:
+    name: "한국어문교육연구회 제258회 학술대회"
+    date-start: "2027-01-15"
+  month: 1
+  year: 2027
