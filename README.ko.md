@@ -14,11 +14,20 @@
 | [`docs/05_statistics.md`](docs/05_statistics.md) | 추정식, 결론을 정하는 규칙, 모의실험 |
 | [`results/simulation.csv`](results/simulation.csv) | 모의실험의 상황별 결과 |
 
-논문의 “저장소 문서 3”은 `docs/03_…`을 가리킨다. 빠진 번호는 나중에 더할 문서의 자리이다.
+논문의 “저장소 문서 3”은 `docs/03_…`을 가리킨다.
 
 ## 나중에 더할 것
 
-측정의 규칙, 코드, 본문을 뺀 문장 표, 결과는 2단계 판정이 2027년 1월 22일에 끝난 뒤에 더한다. 두 저자가 2단계의 판정자이므로, 그 전에 올리면 판정자에게 가린 것이 풀리기 때문이다.
+측정의 규칙, 코드, 본문을 뺀 문장 표, 결과는 2단계 판정이 2027년 1월 22일에 끝난 뒤 투고를 준비하며 더한다. 두 저자가 2단계의 판정자이므로, 그 전에 올리면 판정자에게 가린 것이 풀리기 때문이다. 아래 파일에는 지금 담을 내용만 적어 두었다.
+
+| 자리 | 담을 내용 |
+|---|---|
+| [`docs/00_paper_map.md`](docs/00_paper_map.md) | 논문의 표, 그림, 수치와 파일의 짝 |
+| [`docs/01_corpus.md`](docs/01_corpus.md) | 작품과 판을 고른 기준, OCR |
+| [`docs/02_measurement.md`](docs/02_measurement.md) | 정제와 측정의 규칙 |
+| [`docs/04_human_readings.md`](docs/04_human_readings.md) | 감사와 2단계 판정 |
+| [`docs/06_registration.md`](docs/06_registration.md) | 사전등록과 달라진 점 |
+| [`data/`](data/README.md), [`code/`](code/README.md), [`results/`](results/README.md) | 문장 표, 코드, 결과 |
 
 연구 계획은 2026년 12월 20일 OSF에 사전등록했다(https://osf.io/um82v). 등록은 지금 비공개이며, 논문의 게재가 확정되면 공개된다.
 
