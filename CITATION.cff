@@ -11,16 +11,14 @@ authors:
     given-names: "Yunu"
     orcid: "https://orcid.org/0009-0009-8134-1192"
     affiliation: "Academy of Korean Studies"
-repository-code: "https://github.com/lamaBread/korean-narrative-past-tense"
-license:
-  - Apache-2.0
-  - CC-BY-4.0
-abstract: "Codebook, statistical methods and simulation results for a study of the past-tense suffix ‘-었-’ and narrative speed in Korean fiction printed between 1906 and 1925."
+version: "1.0.1"
+license: CC-BY-4.0
+abstract: "Codebook, list of works, statistical methods and simulation results for a study of the past-tense suffix ‘-었-’ and narrative speed in Korean fiction printed between 1906 and 1925."
 keywords:
   - modern Korean fiction
-  - narration
-  - narrative speed
   - past tense
+  - obligatorification
+  - narrative speed
   - large language model
 preferred-citation:
   type: conference-paper

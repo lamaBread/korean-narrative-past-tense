@@ -7,7 +7,7 @@
 | 파일 | 내용 | sha256 |
 |---|---|---|
 | [`narrative_speed_codebook.md`](../data/codebook/narrative_speed_codebook.md) | 서술 속도를 판정하는 코드북. 사람과 LLM이 같은 글을 읽는다 | `70311bd3551b0c43513b91a7f2471833c9b08f6171abc25e8460843681a512a7` |
-| [`description_instructions.md`](../data/codebook/description_instructions.md) | 현장 문장이 묘사인지를 LLM이 판정할 때 쓰는 글. 술어의 종류에 따른 오즈비의 95% 구간 전체가 1보다 작을 때에만 쓰며, 가설의 판정과는 무관하다 | `2550096f812f522acc0329ac302ec47906d86279da9d803373d98233217c1973` |
+| [`description_instructions.md`](../data/codebook/description_instructions.md) | 현장 문장이 묘사인지를 LLM이 판정할 때 쓰는 글. 술어의 종류에 따른 오즈비의 95% 신뢰구간 전체가 1보다 작을 때에만 쓰며, 가설의 판정과는 무관하다 | `2550096f812f522acc0329ac302ec47906d86279da9d803373d98233217c1973` |
 | [`model_and_call_settings.json`](../data/codebook/model_and_call_settings.json) | 판정 모델과 호출 설정. 안에 적힌 코드 파일은 나중에 더한다 | `146bc65a274106aba615332400dfe17ca4cc4b9a61bb9da4547047d6089ae83d` |
 
 세 파일은 2026년 12월 20일의 사전등록에 `codebooks.zip`으로 묶어 붙인 것이며, 등록한 뒤 바꾸지 않았다. 받은 파일이 등록한 것과 같은지는 다음 명령의 값을 위의 표와 비교해 확인한다. 등록이 공개되면 등록에 붙은 목록 `fixed_files_sha256.tsv`의 값과도 비교할 수 있다.
@@ -40,7 +40,7 @@ LLM은 문장마다 일곱 열쇠가 든 JSON 하나로 답한다. 위의 다섯
 | | 기계 판정 | 비교용 판정 |
 |---|---|---|
 | 모델 | Claude Sonnet 5.5(`claude-sonnet-5-5`) | Qwen4-35B-A3B, Gemma 4 31B-it(둘 다 Q8_0 양자화) |
-| 쓰임 | 가설의 검증 | 민감도 분석. 가설의 검증에는 쓰지 않음 |
+| 쓰임 | 가설의 검증 | 민감도 분석(조건을 바꾼 분석). 가설의 검증에는 쓰지 않음 |
 | 호출 | Anthropic Message Batches API | llama.cpp 서버 |
 | 설정 | effort `high`, 최대 32,000토큰 | temperature 0, 추론 끔, 최대 1,024토큰 |
 
