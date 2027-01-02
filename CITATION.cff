@@ -11,7 +11,7 @@ authors:
     given-names: "Yunu"
     orcid: "https://orcid.org/0009-0009-8134-1192"
     affiliation: "Academy of Korean Studies"
-version: "1.0.2"
+version: "1.0.3"
 license: CC-BY-4.0
 abstract: "Codebook, list of works, statistical methods and simulation results for a study of the past-tense suffix ‘-었-’ and narrative speed in Korean fiction printed between 1906 and 1925."
 keywords:
@@ -22,7 +22,7 @@ keywords:
   - large language model
 preferred-citation:
   type: conference-paper
-  title: "근대소설 서술 지문의 ‘-었-’ 의무화와 서술 속도"
+  title: "근대소설 서술 지문의 ‘-었-’ 의무화와 서술 속도 [Narrative Speed and the Obligatorification of -ess- (‘-었-’) in the Narration of Modern Korean Fiction]"
   authors:
     - family-names: "Lee"
       given-names: "Siheon"

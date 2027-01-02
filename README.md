@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md) | English
 
-This is the companion repository for the paper “근대소설 서술 지문의 ‘-었-’ 의무화와 서술 속도” by Siheon Lee and Yunu Jeon (in Korean). Comparing sentences within the same work of modern Korean fiction from 1906 to 1925, the paper asks whether the past-tense suffix ‘-었-’ (*-ess-*) was used more in summaries (sentences about events or states that last several days or more) and less in the rest of the narration, such as scenes. It will be presented at the 258th conference of 한국어문교육연구회 in January 2027 and has not been published yet.
+This is the companion repository for the paper “Narrative Speed and the Obligatorification of *-ess-* (‘-었-’) in the Narration of Modern Korean Fiction” (근대소설 서술 지문의 ‘-었-’ 의무화와 서술 속도, in Korean) by Siheon Lee and Yunu Jeon. Comparing sentences within the same work of modern Korean fiction from 1906 to 1925, the paper asks whether the past-tense suffix ‘-었-’ (*-ess-*) was used more in summaries (sentences about events or states that last several days or more) and less in the rest of the narration, such as scenes. It will be presented at the 258th conference of 한국어문교육연구회 in January 2027 and has not been published yet.
 
 ## What is here now
 
