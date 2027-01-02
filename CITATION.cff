@@ -11,9 +11,9 @@ authors:
     given-names: "Yunu"
     orcid: "https://orcid.org/0009-0009-8134-1192"
     affiliation: "Academy of Korean Studies"
-version: "1.0.4"
+version: "1.0.5"
 license: CC-BY-4.0
-abstract: "Codebook, list of works, statistical methods and simulation results for a study of the past-tense suffix ‘-었-’ and narrative speed in Korean fiction printed between 1906 and 1925."
+abstract: "Codebook, list of works, statistical methods and simulation results for a study of the past-tense suffix -ess- (‘-었-’) and narrative speed in Korean fiction printed between 1906 and 1925."
 keywords:
   - modern Korean fiction
   - past tense
@@ -31,7 +31,7 @@ preferred-citation:
       given-names: "Yunu"
       orcid: "https://orcid.org/0009-0009-8134-1192"
   conference:
-    name: "한국어문교육연구회 제258회 학술대회"
+    name: "258th conference of the Society for Korean Language & Literary Research (한국어문교육연구회 제258회 학술대회)"
     date-start: "2027-01-15"
   month: 1
   year: 2027
