@@ -38,3 +38,7 @@ The study was preregistered on OSF on December 20, 2026 (https://osf.io/um82v). 
 ## Citation
 
 See [`CITATION.cff`](CITATION.cff).
+
+## Acknowledgements
+
+We thank Byungjun Kim (Academy of Korean Studies) for help in collecting the texts of the fiction from the *Dong-A Ilbo* and the *Chosun Ilbo*.
